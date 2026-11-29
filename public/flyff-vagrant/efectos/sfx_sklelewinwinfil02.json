@@ -1,0 +1,432 @@
+{
+  "name": "sfx_sklelewinwinfil02",
+  "version": "SFX0.2",
+  "fps": 30,
+  "parts": [
+    {
+      "type": 2,
+      "name": "111",
+      "texture": "sfx_sklmagmagmental04-3.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0212,
+            0.0,
+            -0.0253
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 50
+        },
+        {
+          "frame": 150,
+          "position": [
+            -0.0102,
+            0.0,
+            0.009
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmagmagmental04-3.png"
+      ],
+      "particle": {
+        "createEvery": 1,
+        "createCount": 5,
+        "appear": 0,
+        "keep": 0,
+        "disappear": 30,
+        "startVariance": 1.0,
+        "startVarianceY": 0.0,
+        "yLow": 0.0,
+        "yHigh": 0.004000000189989805,
+        "xzLow": 0.0,
+        "xzHigh": 0.20000000298023224,
+        "acceleration": [
+          0.004,
+          0.004,
+          0.004
+        ],
+        "scale": [
+          2.0,
+          2.0,
+          2.0
+        ],
+        "scaleSpeed": [
+          0.1,
+          0.1,
+          0.1
+        ]
+      }
+    },
+    {
+      "type": 2,
+      "name": "111",
+      "texture": "sfx_sklmagmagmental04-3.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 50
+        },
+        {
+          "frame": 150,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmagmagmental04-3.png"
+      ],
+      "particle": {
+        "createEvery": 1,
+        "createCount": 5,
+        "appear": 0,
+        "keep": 0,
+        "disappear": 30,
+        "startVariance": 2.0,
+        "startVarianceY": 0.0,
+        "yLow": 0.0,
+        "yHigh": 0.004000000189989805,
+        "xzLow": 0.0,
+        "xzHigh": 0.20000000298023224,
+        "acceleration": [
+          0.004,
+          0.004,
+          0.004
+        ],
+        "scale": [
+          2.0,
+          2.0,
+          2.0
+        ],
+        "scaleSpeed": [
+          0.1,
+          0.1,
+          0.1
+        ]
+      }
+    },
+    {
+      "type": 2,
+      "name": "111",
+      "texture": "sfx_sklmagmagmental04-3.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            2.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 50
+        },
+        {
+          "frame": 150,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmagmagmental04-3.png"
+      ],
+      "particle": {
+        "createEvery": 1,
+        "createCount": 5,
+        "appear": 0,
+        "keep": 0,
+        "disappear": 30,
+        "startVariance": 3.0,
+        "startVarianceY": 0.0,
+        "yLow": 0.0,
+        "yHigh": 0.004000000189989805,
+        "xzLow": 0.0,
+        "xzHigh": 0.20000000298023224,
+        "acceleration": [
+          0.004,
+          0.004,
+          0.004
+        ],
+        "scale": [
+          2.0,
+          2.0,
+          2.0
+        ],
+        "scaleSpeed": [
+          0.1,
+          0.1,
+          0.1
+        ]
+      }
+    },
+    {
+      "type": 1,
+      "name": "11",
+      "texture": "sfx_sklelewinvoid04.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 2,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        },
+        {
+          "frame": 150,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklelewinvoid04.png"
+      ]
+    },
+    {
+      "type": 2,
+      "name": "11",
+      "texture": "",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 1,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 255
+        },
+        {
+          "frame": 150,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 255
+        }
+      ],
+      "textures": [],
+      "particle": {
+        "createEvery": 1,
+        "createCount": 1,
+        "appear": 0,
+        "keep": 0,
+        "disappear": 0,
+        "startVariance": 0.0,
+        "startVarianceY": 0.0,
+        "yLow": 0.0,
+        "yHigh": 0.0,
+        "xzLow": 0.0,
+        "xzHigh": 0.0,
+        "acceleration": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scaleSpeed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ]
+}

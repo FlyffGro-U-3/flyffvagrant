@@ -1,0 +1,13 @@
+zen.webp: resized from htdocs/public/items/gold.jpg in
+https://github.com/marciobremer/FlyffWeb/tree/0a4780dd281767067a45457aa22445f7d5d6f2ed
+The lighting reference is client/invpreview.ts in the same revision.
+
+WndInventory.png, WndInventory3D.png, WndStatus.png, WndTaskBar.png and icons/hp_potion.png, icons/mp_potion.png:
+packages/client/assets/ui/ at ed3ath/flyff-web-mmo, revision
+7986e75c884174892edc98cc2151df7fcda331fd. Resource ownership is unchanged.
+Skill names and 35 skill icons: reference/resource/propSkill.txt, propSkill.txt.txt and Icon/*.dds at the same pinned ed3ath/flyff-web-mmo revision. Additional skill sounds: PcSkillM-SwordWind1, PcSkillL-IceMissile1, PcSkillD-IceShark, PCSkillM-Healing; Ice Shark texture SFX/Texture/sfx_skleleeleeleenc01.dds.
+
+Final-job icons, native skill motions, SFX meshes/textures and WAVs: see
+tools/world/final-job-media.py and combat-clips.py (same pinned resource tree).
+heal-spell.png and refresher.png: unchanged src/assets/heal_spell_16x16.png and
+icon_refresher_16x16.png from MadrigalStreetCartel/neuz at 564b28af09b70c445ea455924ee76c30a550d875.

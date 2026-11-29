@@ -1,0 +1,8 @@
+ui/heal-spell.png and ui/refresher.png:
+MadrigalStreetCartel/neuz, src/assets/heal_spell_16x16.png and src/assets/icon_refresher_16x16.png
+https://github.com/MadrigalStreetCartel/neuz/tree/564b28af09b70c445ea455924ee76c30a550d875
+Distributed with the original project license in neuz-MPL-2.0.txt.
+
+Flyff class technique media (skill icons, motion clips, meshes, textures, effects and audio):
+https://github.com/ed3ath/flyff-web-mmo/tree/7986e75c884174892edc98cc2151df7fcda331fd/reference/resource
+Source bindings: tools/world/final-job-media.py and tools/world/combat-clips.py.

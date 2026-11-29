@@ -1,0 +1,918 @@
+{
+  "name": "sfx_sklragbowflamearrow02",
+  "version": "SFX0.2",
+  "fps": 30,
+  "parts": [
+    {
+      "type": 1,
+      "name": "1",
+      "texture": "sfx_sklragbowfastattack01-01.dds",
+      "textureFrames": 50,
+      "textureLoop": 20,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        },
+        {
+          "frame": 5,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            2.0,
+            2.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 255
+        },
+        {
+          "frame": 60,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklragbowfastattack01-01.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-02.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-03.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-04.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-05.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-06.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-07.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-08.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-09.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-10.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-11.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-12.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-13.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-14.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-15.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-16.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-17.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-18.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-19.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-20.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-21.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-22.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-23.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-24.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-25.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-26.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-27.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-28.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-29.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-30.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-31.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-32.png"
+      ]
+    },
+    {
+      "type": 1,
+      "name": "1",
+      "texture": "sfx_sklragbowfastattack01-01.dds",
+      "textureFrames": 50,
+      "textureLoop": 20,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 5,
+          "position": [
+            0.4,
+            0.0,
+            0.2
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 255
+        },
+        {
+          "frame": 10,
+          "position": [
+            0.4,
+            0.0,
+            0.2
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            2.0,
+            2.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 255
+        },
+        {
+          "frame": 65,
+          "position": [
+            0.4,
+            0.0,
+            0.2
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklragbowfastattack01-01.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-02.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-03.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-04.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-05.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-06.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-07.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-08.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-09.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-10.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-11.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-12.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-13.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-14.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-15.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-16.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-17.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-18.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-19.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-20.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-21.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-22.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-23.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-24.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-25.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-26.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-27.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-28.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-29.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-30.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-31.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-32.png"
+      ]
+    },
+    {
+      "type": 1,
+      "name": "1",
+      "texture": "sfx_sklragbowfastattack01-01.dds",
+      "textureFrames": 50,
+      "textureLoop": 20,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            -0.3,
+            0.0,
+            0.1
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        },
+        {
+          "frame": 5,
+          "position": [
+            -0.3,
+            0.0,
+            0.1
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            2.0,
+            2.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 255
+        },
+        {
+          "frame": 60,
+          "position": [
+            -0.3,
+            0.0,
+            0.1
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklragbowfastattack01-01.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-02.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-03.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-04.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-05.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-06.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-07.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-08.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-09.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-10.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-11.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-12.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-13.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-14.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-15.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-16.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-17.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-18.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-19.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-20.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-21.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-22.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-23.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-24.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-25.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-26.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-27.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-28.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-29.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-30.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-31.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-32.png"
+      ]
+    },
+    {
+      "type": 1,
+      "name": "1",
+      "texture": "sfx_sklragbowfastattack01-01.dds",
+      "textureFrames": 50,
+      "textureLoop": 20,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 5,
+          "position": [
+            0.2,
+            0.4,
+            0.2
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 255
+        },
+        {
+          "frame": 10,
+          "position": [
+            0.2,
+            0.4,
+            0.2
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            2.0,
+            2.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 255
+        },
+        {
+          "frame": 65,
+          "position": [
+            0.2,
+            0.4,
+            0.2
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklragbowfastattack01-01.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-02.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-03.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-04.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-05.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-06.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-07.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-08.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-09.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-10.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-11.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-12.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-13.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-14.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-15.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-16.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-17.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-18.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-19.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-20.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-21.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-22.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-23.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-24.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-25.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-26.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-27.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-28.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-29.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-30.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-31.png",
+        "efectos/texturas/sfx_sklragbowfastattack01-32.png"
+      ]
+    },
+    {
+      "type": 1,
+      "name": "1",
+      "texture": "sfx_sklrinwarpcasting07.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        },
+        {
+          "frame": 5,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        },
+        {
+          "frame": 15,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            3.0,
+            3.0,
+            3.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklrinwarpcasting07.png"
+      ]
+    },
+    {
+      "type": 1,
+      "name": "1",
+      "texture": "sfx_sklbillgvurtialbold12.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 255
+        },
+        {
+          "frame": 5,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            2.0,
+            2.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        },
+        {
+          "frame": 15,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            3.0,
+            3.0,
+            3.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklbillgvurtialbold12.png"
+      ]
+    },
+    {
+      "type": 2,
+      "name": "1",
+      "texture": "sfx_sklbillgvurtialbold15.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 255
+        },
+        {
+          "frame": 40,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklbillgvurtialbold15.png"
+      ],
+      "particle": {
+        "createEvery": 1,
+        "createCount": 30,
+        "appear": 0,
+        "keep": 0,
+        "disappear": 30,
+        "startVariance": 0.0,
+        "startVarianceY": 0.0,
+        "yLow": 0.20000000298023224,
+        "yHigh": -0.4000000059604645,
+        "xzLow": 0.20000000298023224,
+        "xzHigh": -0.3499999940395355,
+        "acceleration": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "scaleSpeed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "type": 1,
+      "name": "1",
+      "texture": "sfx_sklbillbaraqijalesna01.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        },
+        {
+          "frame": 5,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            2.0,
+            2.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        },
+        {
+          "frame": 15,
+          "position": [
+            -0.0098,
+            0.0,
+            0.0017
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            3.0,
+            3.0,
+            3.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklbillbaraqijalesna01.png"
+      ]
+    },
+    {
+      "type": 1,
+      "name": "1",
+      "texture": "sfx_hitparry01-3.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 255
+        },
+        {
+          "frame": 5,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            2.0,
+            2.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 255
+        },
+        {
+          "frame": 15,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            3.0,
+            3.0,
+            3.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_hitparry01-3.png"
+      ]
+    }
+  ]
+}

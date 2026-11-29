@@ -1,0 +1,169 @@
+{
+  "name": "sfx_sklmagearspikes02",
+  "version": "SFX0.2",
+  "fps": 30,
+  "parts": [
+    {
+      "type": 1,
+      "name": "sfx_npcranmagicball01-01.dds",
+      "texture": "sfx_sklmagearspikes02-5.dds",
+      "textureFrames": 5,
+      "textureLoop": 20,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 200
+        },
+        {
+          "frame": 50,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 200
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmagearspikes02-5.png",
+        "efectos/texturas/sfx_sklmagearspikes02-5.png",
+        "efectos/texturas/sfx_sklmagearspikes02-5.png",
+        "efectos/texturas/sfx_sklmagearspikes02-5.png",
+        "efectos/texturas/sfx_sklmagearspikes02-5.png"
+      ]
+    },
+    {
+      "type": 2,
+      "name": "sfx_npcranmagicball01-01.dds",
+      "texture": "sfx_sklmagearspikes02-5.dds",
+      "textureFrames": 5,
+      "textureLoop": 20,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            0.0,
+            -0.1
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            -90.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        },
+        {
+          "frame": 50,
+          "position": [
+            0.0084,
+            0.0,
+            -0.1033
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            -90.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 100
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmagearspikes02-5.png",
+        "efectos/texturas/sfx_sklmagearspikes02-5.png",
+        "efectos/texturas/sfx_sklmagearspikes02-5.png",
+        "efectos/texturas/sfx_sklmagearspikes02-5.png",
+        "efectos/texturas/sfx_sklmagearspikes02-5.png"
+      ],
+      "particle": {
+        "createEvery": 1,
+        "createCount": 1,
+        "appear": 1,
+        "keep": 0,
+        "disappear": 20,
+        "startVariance": 0.05000000074505806,
+        "startVarianceY": 0.0,
+        "yLow": 0.0,
+        "yHigh": 0.20000000298023224,
+        "xzLow": 0.0,
+        "xzHigh": 0.019999999552965164,
+        "acceleration": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "scaleSpeed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ]
+}

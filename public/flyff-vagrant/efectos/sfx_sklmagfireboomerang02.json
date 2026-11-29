@@ -1,0 +1,161 @@
+{
+  "name": "sfx_sklmagfireboomerang02",
+  "version": "SFX0.1",
+  "fps": 30,
+  "parts": [
+    {
+      "type": 1,
+      "name": "sfx_sklmagfireboomerang02-1.dds",
+      "texture": "sfx_sklmagfireboomerang02-1.dds",
+      "textureFrames": 0,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.8,
+            0.8,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 255
+        },
+        {
+          "frame": 50,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.8,
+            0.8,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            1500.0
+          ],
+          "opacity": 200
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmagfireboomerang02-1.png"
+      ]
+    },
+    {
+      "type": 2,
+      "name": "sfx_sklmagfircasting01-1.dds",
+      "texture": "sfx_sklmagfircasting01-1.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            -90.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        },
+        {
+          "frame": 50,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            -90.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmagfircasting01-1.png"
+      ],
+      "particle": {
+        "createEvery": 1,
+        "createCount": 10,
+        "appear": 1,
+        "keep": 0,
+        "disappear": 20,
+        "startVariance": 0.05000000074505806,
+        "startVarianceY": 0.0,
+        "yLow": 0.0,
+        "yHigh": 0.17000000178813934,
+        "xzLow": 0.0,
+        "xzHigh": 0.019999999552965164,
+        "acceleration": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "scaleSpeed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ]
+}

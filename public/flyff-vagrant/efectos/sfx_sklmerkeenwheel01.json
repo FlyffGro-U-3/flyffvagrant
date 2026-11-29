@@ -1,0 +1,450 @@
+{
+  "name": "sfx_sklmerkeenwheel01",
+  "version": "SFX0.1",
+  "fps": 30,
+  "parts": [
+    {
+      "type": 4,
+      "name": "sfx_sklasschecasting01-2.dds",
+      "texture": "sfx_sklasschecasting01-2.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 4,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 15,
+          "position": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "positionRotation": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.5,
+            0.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        },
+        {
+          "frame": 75,
+          "position": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "positionRotation": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.5,
+            0.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            720.0,
+            0.0
+          ],
+          "opacity": 200
+        },
+        {
+          "frame": 135,
+          "position": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "positionRotation": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.5,
+            0.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            1500.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklasschecasting01-2.png"
+      ],
+      "points": 20
+    },
+    {
+      "type": 4,
+      "name": "sfx_sklmerkeenwheel01-2.dds",
+      "texture": "sfx_sklmerkeenwheel01-2.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 4,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 15,
+          "position": [
+            0.0,
+            0.6,
+            0.0
+          ],
+          "positionRotation": [
+            -1.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.5,
+            0.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        },
+        {
+          "frame": 75,
+          "position": [
+            0.0,
+            0.6,
+            0.0
+          ],
+          "positionRotation": [
+            -1.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.5,
+            0.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            -720.0,
+            0.0
+          ],
+          "opacity": 200
+        },
+        {
+          "frame": 135,
+          "position": [
+            0.0,
+            0.6,
+            0.0
+          ],
+          "positionRotation": [
+            -1.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.5,
+            0.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            -1500.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmerkeenwheel01-2.png"
+      ],
+      "points": 20
+    },
+    {
+      "type": 4,
+      "name": "sfx_sklasschecasting01-2.dds",
+      "texture": "sfx_sklasschecasting01-2.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 4,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 15,
+          "position": [
+            0.0,
+            0.4,
+            0.0
+          ],
+          "positionRotation": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.5,
+            0.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            180.0,
+            0.0
+          ],
+          "opacity": 0
+        },
+        {
+          "frame": 75,
+          "position": [
+            0.0,
+            0.4,
+            0.0
+          ],
+          "positionRotation": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.5,
+            0.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            720.0,
+            0.0
+          ],
+          "opacity": 200
+        },
+        {
+          "frame": 135,
+          "position": [
+            0.0,
+            0.4,
+            0.0
+          ],
+          "positionRotation": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.5,
+            0.0,
+            2.0
+          ],
+          "rotation": [
+            0.0,
+            1500.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklasschecasting01-2.png"
+      ],
+      "points": 20
+    },
+    {
+      "type": 4,
+      "name": "sfx_sklmerkeenwheel01-2.dds",
+      "texture": "sfx_sklmerkeenwheel01-2.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 4,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 15,
+          "position": [
+            0.0,
+            0.3,
+            0.0
+          ],
+          "positionRotation": [
+            -1.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.5,
+            0.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            -80.0,
+            0.0
+          ],
+          "opacity": 0
+        },
+        {
+          "frame": 75,
+          "position": [
+            0.0,
+            0.3,
+            0.0
+          ],
+          "positionRotation": [
+            -1.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.5,
+            0.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            -720.0,
+            0.0
+          ],
+          "opacity": 200
+        },
+        {
+          "frame": 135,
+          "position": [
+            0.0,
+            0.3,
+            0.0
+          ],
+          "positionRotation": [
+            -1.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.5,
+            0.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            -1500.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmerkeenwheel01-2.png"
+      ],
+      "points": 20
+    },
+    {
+      "type": 2,
+      "name": "sfx_gendustrun01.dds",
+      "texture": "sfx_gendustrun01.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 15,
+          "position": [
+            0.0003,
+            0.0,
+            0.0093
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        },
+        {
+          "frame": 135,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            360.0,
+            0.0
+          ],
+          "opacity": 150
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_gendustrun01.png"
+      ],
+      "particle": {
+        "createEvery": 1,
+        "createCount": 20,
+        "appear": 1,
+        "keep": 0,
+        "disappear": 30,
+        "startVariance": 0.0,
+        "startVarianceY": 0.0,
+        "yLow": 0.0,
+        "yHigh": 0.0,
+        "xzLow": -0.029999999329447746,
+        "xzHigh": -0.029999999329447746,
+        "acceleration": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          0.1,
+          0.1,
+          0.1
+        ],
+        "scaleSpeed": [
+          0.005,
+          0.005,
+          0.005
+        ]
+      }
+    }
+  ]
+}

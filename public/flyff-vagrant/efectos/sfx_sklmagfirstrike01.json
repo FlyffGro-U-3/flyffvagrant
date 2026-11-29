@@ -1,0 +1,859 @@
+{
+  "name": "sfx_sklmagfirstrike01",
+  "version": "SFX0.2",
+  "fps": 30,
+  "parts": [
+    {
+      "type": 4,
+      "name": "sfx_sklmaghotair01-2.dds",
+      "texture": "sfx_sklmaghotair01-2.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 4,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            1.0,
+            -1.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        },
+        {
+          "frame": 10,
+          "position": [
+            0.0,
+            1.0,
+            -1.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            2.0,
+            1.0,
+            0.0
+          ],
+          "rotation": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        },
+        {
+          "frame": 18,
+          "position": [
+            0.0,
+            1.0,
+            -0.5
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            3.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmaghotair01-2.png"
+      ],
+      "points": 20
+    },
+    {
+      "type": 4,
+      "name": "sfx_sklmaghotair01-2.dds",
+      "texture": "sfx_sklmaghotair01-2.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 4,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            1.0,
+            -1.0
+          ],
+          "positionRotation": [
+            5.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        },
+        {
+          "frame": 10,
+          "position": [
+            0.0,
+            1.0,
+            -1.0
+          ],
+          "positionRotation": [
+            5.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.5,
+            1.0,
+            0.0
+          ],
+          "rotation": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        },
+        {
+          "frame": 18,
+          "position": [
+            0.0,
+            1.0,
+            -0.5
+          ],
+          "positionRotation": [
+            5.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.5,
+            1.0,
+            0.5
+          ],
+          "rotation": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmaghotair01-2.png"
+      ],
+      "points": 20
+    },
+    {
+      "type": 1,
+      "name": "sfx_sklmaghotair01-p01.dds",
+      "texture": "sfx_sklmaghotair01-p01.dds",
+      "textureFrames": 9,
+      "textureLoop": 40,
+      "enabled": true,
+      "billType": 4,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 5,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            2.0,
+            0.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        },
+        {
+          "frame": 95,
+          "position": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            3.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 100
+        },
+        {
+          "frame": 130,
+          "position": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            3.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        },
+        {
+          "frame": 290,
+          "position": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            3.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmaghotair01-p01.png",
+        "efectos/texturas/sfx_sklmaghotair01-p02.png",
+        "efectos/texturas/sfx_sklmaghotair01-p03.png",
+        "efectos/texturas/sfx_sklmaghotair01-p04.png",
+        "efectos/texturas/sfx_sklmaghotair01-p05.png",
+        "efectos/texturas/sfx_sklmaghotair01-p06.png",
+        "efectos/texturas/sfx_sklmaghotair01-p07.png",
+        "efectos/texturas/sfx_sklmaghotair01-p08.png",
+        "efectos/texturas/sfx_sklmaghotair01-p09.png"
+      ]
+    },
+    {
+      "type": 1,
+      "name": "sfx_sklmaghotair01-p01.dds",
+      "texture": "sfx_sklmaghotair01-p01.dds",
+      "textureFrames": 9,
+      "textureLoop": 40,
+      "enabled": true,
+      "billType": 4,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 5,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            2.0,
+            0.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            90.0,
+            0.0
+          ],
+          "opacity": 0
+        },
+        {
+          "frame": 95,
+          "position": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            3.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            90.0,
+            0.0
+          ],
+          "opacity": 100
+        },
+        {
+          "frame": 130,
+          "position": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            3.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            90.0,
+            0.0
+          ],
+          "opacity": 150
+        },
+        {
+          "frame": 290,
+          "position": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            3.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            90.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmaghotair01-p01.png",
+        "efectos/texturas/sfx_sklmaghotair01-p02.png",
+        "efectos/texturas/sfx_sklmaghotair01-p03.png",
+        "efectos/texturas/sfx_sklmaghotair01-p04.png",
+        "efectos/texturas/sfx_sklmaghotair01-p05.png",
+        "efectos/texturas/sfx_sklmaghotair01-p06.png",
+        "efectos/texturas/sfx_sklmaghotair01-p07.png",
+        "efectos/texturas/sfx_sklmaghotair01-p08.png",
+        "efectos/texturas/sfx_sklmaghotair01-p09.png"
+      ]
+    },
+    {
+      "type": 2,
+      "name": "sfx_sklmaghotair01-1.dds",
+      "texture": "sfx_sklmaghotair01-1.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 10,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 100
+        },
+        {
+          "frame": 130,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 100
+        },
+        {
+          "frame": 300,
+          "position": [
+            0.0028,
+            0.0,
+            0.0092
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 100
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmaghotair01-1.png"
+      ],
+      "particle": {
+        "createEvery": 10,
+        "createCount": 20,
+        "appear": 5,
+        "keep": 0,
+        "disappear": 60,
+        "startVariance": 0.5,
+        "startVarianceY": 0.0,
+        "yLow": 0.009999999776482582,
+        "yHigh": 0.029999999329447746,
+        "xzLow": 0.004999999888241291,
+        "xzHigh": 0.029999999329447746,
+        "acceleration": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          0.1,
+          0.1,
+          0.1
+        ],
+        "scaleSpeed": [
+          0.01,
+          0.01,
+          0.01
+        ]
+      }
+    },
+    {
+      "type": 2,
+      "name": "sfx_sklmaghotair01-4.dds",
+      "texture": "sfx_sklmaghotair01-4.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 10,
+          "position": [
+            0.0048,
+            0.0,
+            0.0086
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 50
+        },
+        {
+          "frame": 130,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 100
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmaghotair01-4.png"
+      ],
+      "particle": {
+        "createEvery": 20,
+        "createCount": 20,
+        "appear": 5,
+        "keep": 50,
+        "disappear": 60,
+        "startVariance": 0.4000000059604645,
+        "startVarianceY": 0.0,
+        "yLow": 0.009999999776482582,
+        "yHigh": 0.05999999865889549,
+        "xzLow": 0.0010000000474974513,
+        "xzHigh": 0.00800000037997961,
+        "acceleration": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          0.1,
+          0.1,
+          0.1
+        ],
+        "scaleSpeed": [
+          0.007,
+          0.007,
+          0.007
+        ]
+      }
+    },
+    {
+      "type": 4,
+      "name": "sfx_sklmaghotair01-p01.dds",
+      "texture": "sfx_sklelefirfirbrd01-10.dds",
+      "textureFrames": 10,
+      "textureLoop": 30,
+      "enabled": true,
+      "billType": 4,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 5,
+          "position": [
+            0.0,
+            -0.2,
+            0.0
+          ],
+          "positionRotation": [
+            3.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.7,
+            2.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        },
+        {
+          "frame": 15,
+          "position": [
+            0.0,
+            -0.2,
+            0.0
+          ],
+          "positionRotation": [
+            3.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.7,
+            2.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        },
+        {
+          "frame": 130,
+          "position": [
+            0.0,
+            -0.2,
+            0.0
+          ],
+          "positionRotation": [
+            3.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            2.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 100
+        },
+        {
+          "frame": 300,
+          "position": [
+            0.0,
+            -0.3,
+            0.0
+          ],
+          "positionRotation": [
+            3.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            3.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklelefirfirbrd01-10.png",
+        "efectos/texturas/sfx_sklelefirfirbrd01-11.png",
+        "efectos/texturas/sfx_sklelefirfirbrd01-12.png",
+        "efectos/texturas/sfx_sklelefirfirbrd01-13.png",
+        "efectos/texturas/sfx_sklelefirfirbrd01-14.png",
+        "efectos/texturas/sfx_sklelefirfirbrd01-15.png",
+        "efectos/texturas/sfx_sklelefirfirbrd01-16.png",
+        "efectos/texturas/sfx_sklelefirfirbrd01-17.png",
+        "efectos/texturas/sfx_sklelefirfirbrd01-18.png",
+        "efectos/texturas/sfx_sklelefirfirbrd01-19.png"
+      ],
+      "points": 20
+    },
+    {
+      "type": 1,
+      "name": "11",
+      "texture": "sfx_sklmagfirstrike01.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 255
+        },
+        {
+          "frame": 10,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        },
+        {
+          "frame": 25,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 80
+        },
+        {
+          "frame": 300,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            4.0,
+            4.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmagfirstrike01.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,644 @@
+{
+  "name": "sfx_sklmagmagmental01",
+  "version": "SFX0.2",
+  "fps": 30,
+  "parts": [
+    {
+      "type": 4,
+      "name": "sfx_genlodelight01-1.dds",
+      "texture": "sfx_sklmagmagmental01-4.dds",
+      "textureFrames": 4,
+      "textureLoop": 10,
+      "enabled": true,
+      "billType": 4,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 5,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            0.01,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        },
+        {
+          "frame": 25,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.3,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.5,
+            2.0,
+            0.7
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 80
+        },
+        {
+          "frame": 85,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            2.5,
+            2.5,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmagmagmental01-4.png",
+        "efectos/texturas/sfx_sklmagmagmental01-4.png",
+        "efectos/texturas/sfx_sklmagmagmental01-4.png",
+        "efectos/texturas/sfx_sklmagmagmental01-4.png"
+      ],
+      "points": 20
+    },
+    {
+      "type": 4,
+      "name": "sfx_genlodestar01-1.dds",
+      "texture": "sfx_sklmagmagmental01-4.dds",
+      "textureFrames": 4,
+      "textureLoop": 15,
+      "enabled": true,
+      "billType": 4,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            0.01,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        },
+        {
+          "frame": 20,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.5,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            2.3,
+            1.0,
+            0.7
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        },
+        {
+          "frame": 85,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            3.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmagmagmental01-4.png",
+        "efectos/texturas/sfx_sklmagmagmental01-4.png",
+        "efectos/texturas/sfx_sklmagmagmental01-4.png",
+        "efectos/texturas/sfx_sklmagmagmental01-4.png"
+      ],
+      "points": 20
+    },
+    {
+      "type": 2,
+      "name": "sfx_genlevelup01-p01.dds",
+      "texture": "sfx_sklmagmagelemen02-4.dds",
+      "textureFrames": 4,
+      "textureLoop": 10,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 5,
+          "position": [
+            0.0009,
+            0.0,
+            0.0024
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        },
+        {
+          "frame": 85,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            360.0,
+            0.0
+          ],
+          "opacity": 150
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmagmagelemen02-4.png",
+        "efectos/texturas/sfx_sklmagmagelemen02-4.png",
+        "efectos/texturas/sfx_sklmagmagelemen02-4.png",
+        "efectos/texturas/sfx_sklmagmagelemen02-4.png"
+      ],
+      "particle": {
+        "createEvery": 1,
+        "createCount": 10,
+        "appear": 1,
+        "keep": 0,
+        "disappear": 10,
+        "startVariance": 0.6000000238418579,
+        "startVarianceY": 0.0,
+        "yLow": 0.0,
+        "yHigh": 0.009999999776482582,
+        "xzLow": 0.0,
+        "xzHigh": 0.15000000596046448,
+        "acceleration": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          0.4,
+          0.4,
+          0.4
+        ],
+        "scaleSpeed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "type": 1,
+      "name": "Y",
+      "texture": "sfx_sklmagmagmental03.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 2,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 100
+        },
+        {
+          "frame": 10,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            3.0,
+            3.0,
+            3.0
+          ],
+          "rotation": [
+            500.0,
+            500.0,
+            500.0
+          ],
+          "opacity": 180
+        },
+        {
+          "frame": 85,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            2.0,
+            2.0,
+            1.0
+          ],
+          "rotation": [
+            360.0,
+            360.0,
+            360.0
+          ],
+          "opacity": 80
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmagmagmental03.png"
+      ]
+    },
+    {
+      "type": 4,
+      "name": "kk",
+      "texture": "sfx_sklmagmagmental04-4.dds",
+      "textureFrames": 4,
+      "textureLoop": 10,
+      "enabled": true,
+      "billType": 4,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 15,
+          "position": [
+            0.0,
+            0.3,
+            0.0
+          ],
+          "positionRotation": [
+            11.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 255
+        },
+        {
+          "frame": 85,
+          "position": [
+            0.0,
+            0.3,
+            0.0
+          ],
+          "positionRotation": [
+            11.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.8,
+            1.0,
+            0.8
+          ],
+          "rotation": [
+            0.0,
+            860.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmagmagmental04-4.png",
+        "efectos/texturas/sfx_sklmagmagmental04-4.png",
+        "efectos/texturas/sfx_sklmagmagmental04-4.png",
+        "efectos/texturas/sfx_sklmagmagmental04-4.png"
+      ],
+      "points": 20
+    },
+    {
+      "type": 4,
+      "name": "lll",
+      "texture": "sfx_sklmagmagmental04.dds",
+      "textureFrames": 1,
+      "textureLoop": 1,
+      "enabled": true,
+      "billType": 4,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 0,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.3,
+            0.0,
+            0.3
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 255
+        },
+        {
+          "frame": 10,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            0.3,
+            4.0,
+            0.3
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 150
+        },
+        {
+          "frame": 55,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            6.0,
+            0.0,
+            0.1442
+          ],
+          "scale": [
+            0.3,
+            4.0,
+            0.3
+          ],
+          "rotation": [
+            0.0,
+            360.0,
+            0.0
+          ],
+          "opacity": 20
+        },
+        {
+          "frame": 85,
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.3,
+            4.0,
+            0.3
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 0
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmagmagmental04.png"
+      ],
+      "points": 20
+    },
+    {
+      "type": 2,
+      "name": "bv",
+      "texture": "sfx_sklmagmagmental04-5.dds",
+      "textureFrames": 5,
+      "textureLoop": 20,
+      "enabled": true,
+      "billType": 1,
+      "alphaType": 2,
+      "keys": [
+        {
+          "frame": 10,
+          "position": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 255
+        },
+        {
+          "frame": 85,
+          "position": [
+            0.0,
+            -0.5,
+            0.0
+          ],
+          "positionRotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "opacity": 255
+        }
+      ],
+      "textures": [
+        "efectos/texturas/sfx_sklmagmagmental04-5.png",
+        "efectos/texturas/sfx_sklmagmagmental04-5.png",
+        "efectos/texturas/sfx_sklmagmagmental04-5.png",
+        "efectos/texturas/sfx_sklmagmagmental04-5.png",
+        "efectos/texturas/sfx_sklmagmagmental04-5.png"
+      ],
+      "particle": {
+        "createEvery": 1,
+        "createCount": 2,
+        "appear": 0,
+        "keep": 0,
+        "disappear": 40,
+        "startVariance": 0.30000001192092896,
+        "startVarianceY": 1.0,
+        "yLow": 0.0,
+        "yHigh": 0.0,
+        "xzLow": 0.0,
+        "xzHigh": 0.029999999329447746,
+        "acceleration": [
+          0.0,
+          0.001,
+          0.0
+        ],
+        "scale": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "scaleSpeed": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "DK": [
+    {
+      "name": "Clean Hit",
+      "motion": "SklVagCleanHit",
+      "effect": "sfx_sklvagcleanhit01",
+      "sound": "pcskilld-clean hit"
+    },
+    {
+      "name": "Keenwheel",
+      "motion": "SklVagCleanHit",
+      "effect": "sfx_sklmerkeenwheel01",
+      "sound": "pcskilld-keenwheel"
+    },
+    {
+      "name": "Slash",
+      "motion": "SklVagCleanHit",
+      "effect": "sfx_sklmersplmash01",
+      "sound": "pcskilld-splmash"
+    },
+    {
+      "name": "Power Swing",
+      "motion": "SklKntTwoPwswng",
+      "effect": "sfx_sklknttwopwswng01",
+      "sound": "pcskilld-powerswing"
+    },
+    {
+      "name": "Protection",
+      "motion": "SklVagCleanHit",
+      "effect": "sfx_sklmerprotection02",
+      "sound": "pcskilld-protection"
+    },
+    {
+      "name": "Guillotine",
+      "motion": "SklMerOneSpecia",
+      "effect": "sfx_sklmeroneguillo01",
+      "sound": "pcskilld-guillotine"
+    },
+    {
+      "name": "Special Hit",
+      "motion": "SklMerOneSpecia",
+      "effect": "sfx_sklmeronespecia01",
+      "sound": "pcskillm-specialhit"
+    },
+    {
+      "name": "Cross Strike",
+      "motion": "SklBldDblCross",
+      "effect": "sfx_sklblddblcross01",
+      "sound": "pcskilld-crossstk"
+    },
+    {
+      "name": "Armor Penetrate",
+      "motion": "SklBldDblArmpen",
+      "effect": "sfx_sklblddblarmpen01",
+      "sound": "pcskilld-armorpen"
+    },
+    {
+      "name": "Silent Strike",
+      "motion": "SklBldDswSilent",
+      "effect": "sfx_sklblddswsilent01",
+      "sound": "pcskilld-silentstk"
+    },
+    {
+      "name": "Hawk Attack",
+      "motion": "SklBldDaxHawatt",
+      "effect": "sfx_sklblddaxhawatt02",
+      "sound": "pcskilld-hawkatk"
+    },
+    {
+      "name": "Berserk",
+      "motion": "SklBldSuppor",
+      "effect": "sfx_sklbldsupberzer01",
+      "sound": "pcskilld-berzerke"
+    }
+  ],
+  "DW": [
+    {
+      "name": "Psychic Bomb",
+      "motion": "SklPsyPsychi01",
+      "effect": "sfx_sklpsypsychicbomb01",
+      "sound": "pcskilld-psybomb"
+    },
+    {
+      "name": "Demonology",
+      "motion": "SklPsyNolgy01",
+      "effect": "sfx_sklpsydemonolgy01",
+      "sound": "pcskilld-demonolgy"
+    },
+    {
+      "name": "Satanology",
+      "motion": "SklPsyNolgy01",
+      "effect": "sfx_sklpsysatanolgy02",
+      "sound": "pcskilld-satanolgy"
+    },
+    {
+      "name": "Stone Spike",
+      "motion": "SklMagWinCasting01",
+      "effect": "sfx_sklmagearspikes02",
+      "sound": "pcskilll-spikestone1"
+    },
+    {
+      "name": "Mental Sign",
+      "motion": "SklAssHeaCasting01",
+      "effect": "sfx_sklasschementalsign01",
+      "sound": "pcskilll-mentalsign"
+    },
+    {
+      "name": "Maximum Crisis",
+      "motion": "SklPsySquare01",
+      "effect": "sfx_sklpsymaximumcrisis01",
+      "sound": "pcskilld-maxcrisis"
+    },
+    {
+      "name": "Ice Missile",
+      "motion": "SklMagWinCasting01",
+      "effect": "sfx_sklmagwaticemis02",
+      "sound": "pcskilll-icemissile1"
+    },
+    {
+      "name": "Psychic Square",
+      "motion": "SklPsySquare01",
+      "effect": "sfx_sklpsypsychicsquare02",
+      "sound": "pcskillm-psysquare"
+    },
+    {
+      "name": "Crucio Spell",
+      "motion": "SklPsyNolgy01",
+      "effect": "sfx_sklpsycruciospell02",
+      "sound": "pcskilld-cruciosp"
+    },
+    {
+      "name": "Static Ball",
+      "motion": "SklMagWinCasting01",
+      "effect": "sfx_sklmagelelgtbal02",
+      "sound": "pcskilll-lgtball1"
+    },
+    {
+      "name": "Rock Crash",
+      "motion": "SklMagWinCasting01",
+      "effect": "sfx_sklmagrockcrash01",
+      "sound": "pcskillm-rockcrash"
+    },
+    {
+      "name": "Strongwind",
+      "motion": "SklMagWinCasting01",
+      "effect": "sfx_sklmagstrongwind02",
+      "sound": "pcskillm-strongwind1"
+    }
+  ],
+  "ELF": [
+    {
+      "name": "Auto Shot",
+      "motion": "SklAcrBow",
+      "effect": "sfx_sklacrbowautoshot03",
+      "sound": "pcskillm-autoshot03"
+    },
+    {
+      "name": "Junk Arrow",
+      "motion": "SklAcrBow",
+      "effect": "sfx_sklacrbowjunk03",
+      "sound": "pcskillm_junkarrow02"
+    },
+    {
+      "name": "Aimed Shot",
+      "motion": "SklAcrAimed",
+      "effect": "sfx_sklacrbowaimed03",
+      "sound": "pcskillm-aimedshot02"
+    },
+    {
+      "name": "Ice Arrow",
+      "motion": "SklRagIceArr",
+      "effect": "sfx_sklragbowicearrow02",
+      "sound": "pcskillm-icearrow02"
+    },
+    {
+      "name": "Heal Rain",
+      "motion": "SklRinHeal01",
+      "effect": "sfx_sklringhealrain02",
+      "sound": "pcskilld-healrain"
+    },
+    {
+      "name": "Arrow Rain",
+      "motion": "SklAcrRain",
+      "effect": "sfx_sklacrbowarrowrain03",
+      "sound": "pcskillm-arrowrain02"
+    },
+    {
+      "name": "Fast Shot",
+      "motion": "SklRagSuppor",
+      "effect": "sfx_sklragbowfastattack01",
+      "sound": "pcskillm-fastattack"
+    },
+    {
+      "name": "Flame Arrow",
+      "motion": "SklRagFlamea",
+      "effect": "sfx_sklragbowflamearrow02",
+      "sound": "pcskillm-flamearrow03"
+    },
+    {
+      "name": "Piercing Arrow",
+      "motion": "SklRagPierci",
+      "effect": "sfx_sklragbowpiercingarrow02",
+      "sound": "pcskillm-piercingarrow02"
+    },
+    {
+      "name": "Poison Arrow",
+      "motion": "SklRagPoison",
+      "effect": "sfx_sklragbowpoisonarrow02",
+      "sound": "pcskillm-poisonarrow02"
+    },
+    {
+      "name": "Silent Arrow",
+      "motion": "SklRagSltaro",
+      "effect": "sfx_sklragbowsilentarrow02",
+      "sound": "pcskillm-silentarrow02"
+    },
+    {
+      "name": "Triple shot",
+      "motion": "SklRagTriple",
+      "effect": "sfx_sklragbowtripleshot02",
+      "sound": "pcskillm-tripleshot02"
+    }
+  ],
+  "DL": [
+    {
+      "name": "Straight Punch",
+      "motion": "SklVagCleanHit",
+      "effect": "sfx_sklassknutampinghole01",
+      "sound": "pcskilld-tampinghole"
+    },
+    {
+      "name": "Power Fist",
+      "motion": "SklAssKnuPowerf",
+      "effect": "sfx_sklassknupowerf01",
+      "sound": "pcskilll-powerfist"
+    },
+    {
+      "name": "Burst Crack",
+      "motion": "SklVagCleanHit",
+      "effect": "sfx_sklassknuburstcrack01",
+      "sound": "pcskilld-burstcrack"
+    },
+    {
+      "name": "Baraqijal Esna",
+      "motion": "SklBilPoster01",
+      "effect": "sfx_sklbillbaraqijalesna01",
+      "sound": "pcskilld-baraqijal"
+    },
+    {
+      "name": "Beef Up",
+      "motion": "SklAssHeaCasting01",
+      "effect": "sfx_sklasschebeefup01",
+      "sound": "pcskilll-beefup"
+    },
+    {
+      "name": "Asalraalaikum",
+      "motion": "SklBilSquare01",
+      "effect": "sfx_sklbillasalraalaikum01",
+      "sound": "pcskilld-asalraala"
+    },
+    {
+      "name": "Heal",
+      "motion": "SklAssHeaCasting01",
+      "effect": "sfx_sklassheahealing01",
+      "sound": "pcskillm-healing"
+    },
+    {
+      "name": "Belial Smashing",
+      "motion": "SklBilHit",
+      "effect": "sfx_sklbillbelialsmeshing02",
+      "sound": "pcskilld-belialsma"
+    },
+    {
+      "name": "Piercing Serpent",
+      "motion": "SklBilPierci",
+      "effect": "sfx_sklbillpiercingserpent02",
+      "sound": "pcskilld-piercingser"
+    },
+    {
+      "name": "Blood Fist",
+      "motion": "SklBilHit",
+      "effect": "sfx_sklbillbloodfist02",
+      "sound": "pcskilld-bloodfist"
+    },
+    {
+      "name": "Sonichand",
+      "motion": "SklBilSonic",
+      "effect": "sfx_sklbillsonichand02",
+      "sound": "pcskilld-sonichand"
+    },
+    {
+      "name": "Bgvur Tialbold",
+      "motion": "SklBilPoster01",
+      "effect": "sfx_sklbillgvurtialbold01",
+      "sound": "pcskilld-gvurtial"
+    }
+  ],
+  "MG": [
+    {
+      "name": "Mental Strike",
+      "motion": "SklMagWinCasting01",
+      "effect": "sfx_sklmagmagmental01",
+      "sound": "pcskilll-mentalstk"
+    },
+    {
+      "name": "Flame Ball",
+      "motion": "SklMagWinCasting01",
+      "effect": "sfx_sklmagfireboomerang02",
+      "sound": "pcskillm-fire boomerang1"
+    },
+    {
+      "name": "Fire Strike",
+      "motion": "SklMagWinCasting01",
+      "effect": "sfx_sklmagfirstrike01",
+      "sound": "pcskillm-firestk"
+    },
+    {
+      "name": "Lightingstorm",
+      "motion": "SklEleMulCasting01",
+      "effect": "sfx_sklelemullgtstm01",
+      "sound": "pcskillm-lgtstorm"
+    },
+    {
+      "name": "Water Master",
+      "motion": "SklEleWatCasting01",
+      "effect": "sfx_sklelewatwatenc01",
+      "sound": "pcskillm-watmaster"
+    },
+    {
+      "name": "Firebird",
+      "motion": "SklEleFirCasting01",
+      "effect": "sfx_sklelefirfirbrd02",
+      "sound": "pcskilld-firebird"
+    },
+    {
+      "name": "Iceshark",
+      "motion": "SklEleWatCasting01",
+      "effect": "sfx_sklelewaticeshk02",
+      "sound": "pcskilld-iceshark"
+    },
+    {
+      "name": "Lightning Strike",
+      "motion": "SklEleEleCasting01",
+      "effect": "sfx_skleleelethunst01",
+      "sound": "pcskilld-thunderstk"
+    },
+    {
+      "name": "Earthquake",
+      "motion": "SklEleEarCasting01",
+      "effect": "sfx_skleleearearsqk02",
+      "sound": "pcskilld-earthquake"
+    },
+    {
+      "name": "Windfield",
+      "motion": "SklEleWinCasting01",
+      "effect": "sfx_sklelewinwinfil02",
+      "sound": "pcskilld-windfld1"
+    },
+    {
+      "name": "Fire Master",
+      "motion": "SklEleFirCasting01",
+      "effect": "sfx_sklelefirfirenc01",
+      "sound": "pcskillm-firemaster"
+    },
+    {
+      "name": "Earth Divider",
+      "motion": "SklKntTswEthdvd",
+      "effect": "sfx_sklknttswethdvd01",
+      "sound": "pcskilld-earthdiv"
+    }
+  ]
+}

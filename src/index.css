@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #0c1018;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.z-15 {
+  z-index: 15;
+}
+
+.mu-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.mu-scroll::-webkit-scrollbar-track {
+  background: rgba(12, 16, 24, 0.7);
+}
+
+.mu-scroll::-webkit-scrollbar-thumb {
+  background: rgba(217, 119, 6, 0.45);
+  border-radius: 9999px;
+}
+
+.mu-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 158, 11, 0.75);
+}
+
+.realm-screen,.realm-load{background-position:center;background-size:cover}
+.realm-auth{margin-left:3vw;max-width:min(31rem,51vw)}
+.realm-roster{flex:1;min-height:0;display:grid;grid-template-columns:min(32%,22rem) 1fr;grid-template-rows:minmax(0,1fr) auto;gap:.5rem;align-items:center}
+.realm-controls,.realm-enter{grid-column:1;z-index:1;max-height:100%;overflow:auto}
+.realm-controls{grid-row:1}
+.realm-enter{grid-row:2}
+.realm-turn{grid-column:2;grid-row:1/3;align-self:stretch;touch-action:none;cursor:grab;display:grid;align-content:end;justify-content:center}
+.realm-turn span{padding:.4rem 1rem;border-radius:22px;background:#091322c9;color:#e8d8ae;font:small Georgia,serif}
+.realm-astral{color:#e3d1ff;border-color:#8866aa;background:#221832}
+.realm-astral[aria-pressed=true]{border-color:#f2cd84;background:#423051}
+.realm-load{position:fixed;inset:0;z-index:100;display:flex;align-items:center;color:#fff2d4;background-color:#101828}
+.realm-load>div{margin-left:8vw;width:min(40vw,27rem);text-shadow:0 2px 5px #08101d}
+.realm-load h1{font:clamp(2rem,7vw,6rem) Georgia,serif;color:#f5d39d}
+.realm-load small{letter-spacing:.25em}
+.realm-load progress{display:block;width:100%;height:.75rem;margin-top:1rem;border:1px solid #c9a56c;border-radius:5px;overflow:hidden;appearance:none;background:#202235}
+.realm-load progress::-webkit-progress-bar{background:#202235}
+.realm-load progress:indeterminate{background:linear-gradient(95deg,#292036,#b47b43,#fff0b3,#292036);background-size:220%;animation:realm-pulse 1.5s ease infinite alternate}
+.realm-load progress:indeterminate::-webkit-progress-bar{background:transparent}
+@keyframes realm-pulse{to{background-position:100%}}
+@media(prefers-reduced-motion:reduce){.realm-load progress:indeterminate{animation:none}}
+@media(orientation:portrait){.realm-auth{max-width:100%;margin:28vh 0 0}.realm-login{background-position:70% top;background-size:auto 73vh;background-repeat:no-repeat;background-color:#101629}.realm-roster{grid-template-columns:1fr;grid-template-rows:1fr auto auto}.realm-turn{grid-column:1;grid-row:1}.realm-controls{grid-row:2;max-height:38vh}.realm-enter{grid-row:3}.realm-load>div{margin-top:50vh;width:80vw}}
+@media(orientation:portrait){.realm-canvas{height:52vh;top:4vh}}
+
+.realm-button, button[data-testid^="hud-"].rounded-full {
+  border-color: #b78b4d;
+  background-image: linear-gradient(155deg, #e9d29a36, transparent 32%, #20120b61 77%, #b9965d30);
+  box-shadow: inset 0 0 0 2px #352517bf, inset 0 0 0 3px #d6bd815c, 0 2px 5px #170e098c;
+  font-family: Georgia, serif;
+}
+.realm-button, .realm-board {
+  background-color: #201b18; color: #f1ddba; border: 1px solid #927047; border-radius: 6px;
+}
+.kingdom-inventory {
+  background: linear-gradient(115deg,#1f1814ee,#0e1320f7 53%,#221c16ed),url('/flyff-vagrant/ui/inventory-frame.webp') center/cover;
+  box-shadow: inset 0 0 0 2px #483525, inset 0 0 20px #120904, 0 12px 60px #000b;
+}
+
+.inventory-tray {
+  background: radial-gradient(ellipse at top, #443729a8, #14120fea 82%);
+  box-shadow: inset 0 0 10px #170e09b3;
+}
+.inventory-tray .grid button {
+  border-radius: 3px; box-shadow: inset 0 0 0 1px #c0a17329, inset 0 -5px 12px #0004;
+}
+
+.item-portrait { display:inline-grid; place-items:center; position:relative; flex-shrink:0; pointer-events:none; }
+.item-portrait > img, .item-portrait > svg { width:100%; height:100%; object-fit:contain; }
+.item-upgraded > * { filter:drop-shadow(0 0 2px var(--shine)); }
+@media (prefers-reduced-motion:no-preference) {
+  .item-upgraded::after { content:''; position:absolute; right:11%; top:10%; width:32%; height:32%; background:var(--sparkle) center/contain no-repeat; mix-blend-mode:screen; filter:drop-shadow(0 0 2px var(--shine)); animation:mu-item-sparkle var(--sparkle-period) ease-in-out infinite; }
+  @keyframes mu-item-sparkle { 0%,65%,100% {opacity:0; transform:scale(.4)} 83% {opacity:1; transform:scale(1)} }
+}
+
+.flyff-vitals { width:190px; background-size:100% 100%;border:0; border-radius:6px; color:#34283a; padding:4px 10px 6px; font: bold 10px/1.2 system-ui; box-shadow:1px 2px 5px #23172088; }
+.flyff-vitals strong {display:block;border-bottom:1px solid #ae826c}
+.flyff-gauge {display:flex;align-items:center;gap:3px;margin-top:2px}
+.flyff-gauge b {width:2.3em;color:#47547b}
+.flyff-gauge span {position:relative;flex:1;height:11px;background:#776e70;border:1px solid #a69c96;border-radius:5px;overflow:hidden}
+.flyff-gauge i {position:absolute;inset:0 auto 0 0;background-image:linear-gradient(#ffffff66,transparent 55%,#0002)}
+.flyff-gauge em {position:absolute;inset:0;color:white;text-align:center;font: bold 9px/9px system-ui;text-shadow:0 1px 2px #000}
+.flyff-action-slots {background-position:center;background-size:auto 100%;border:2px ridge #d0a386;padding:5px}
+.flyff-action-slots button {border:2px inset #b29673}
+
+.flyff-vitals {position:relative;height:110px;padding:3px 10px 8px 5px}
+.flyff-vitals strong {display:block;height:17px;overflow:hidden;white-space:nowrap}
+.flyff-vitals aside {position:absolute;top:34px;left:8px;width:62px;text-align:center;color:#413934}
+.flyff-vitals aside small {display:block;font-size:9px}
+.flyff-gauge {margin:4px 0 0 68px;background:#dedad7}
+
+.pack-tabs {display:flex;gap:4px;padding:5px 10px;background:#26201d}
+.pack-tabs button {flex:1;border:1px solid #866747;border-radius:3px;padding:7px;color:#ead8b9;font:600 14px Georgia,serif}
+.pack-tabs button[aria-pressed=true] {background:#e5d0b2;color:#36281a;box-shadow:inset 0 0 0 2px #fff3}
+.native-bag {background:linear-gradient(#221c19ce,#201a18c9),url('/flyff-vagrant/ui/WndInventory.png') center/100% 100%}
+.native-doll {background:linear-gradient(#231c19ad,#211a17bd),url('/flyff-vagrant/ui/WndInventory3D.png') center/100% 100%}
+.flyff-vitals {height:auto;min-height:116px;isolation:isolate;background-image:none!important;color:#ffebcc;background-color:#28221ed6;border:1px solid #c5a373;border-radius:6px;box-shadow:inset 0 0 0 2px #6f533c88,0 2px 6px #17120fb0}
+.flyff-vitals::before {content:'';position:absolute;inset:0;z-index:-1;background:url('/flyff-vagrant/ui/WndStatus.png') center/100% 100%;opacity:.18}
+.flyff-vitals aside {color:#fde7be}
+.flyff-vitals footer {font-size:10px;margin-top:5px;text-align:center;line-height:1.3}
+[data-hud-layout] button:not([aria-pressed=true]),[data-testid=hud-joystick] {border-color:#ac8c59;background-image:linear-gradient(150deg,#e7c88b32,transparent 38%,#20140c52);box-shadow:inset 0 0 0 1px #393026,inset 0 0 0 2px #dcc19455,0 2px 4px #17110c88}
+[data-testid=hud-joystick] {background:radial-gradient(circle,#5a4a38c9,#29231de0 66%,#90764c 68%,#33271b 72%);border:2px solid #b09057}
+
+.flyff-vitals { width:clamp(175px,24vw,235px);padding:6px 9px;min-height:0;font-variant-numeric:tabular-nums }
+.flyff-vitals aside {position:static;width:auto;text-align:left;padding:2px 0;color:#ebd4a8}
+.flyff-vitals .flyff-gauge {margin:2px 0;background:none}.flyff-vitals .flyff-gauge b {color:#f2e1c9}.flyff-vitals footer {border-top:1px solid #aa907080;padding-top:3px}
+.flyff-vitals strong { display:flex; justify-content:space-between; align-items:baseline; gap:.4em; height:auto }
+.flyff-vitals strong small { white-space:nowrap; color:#e3d5bd }
+.flyff-vitals footer { text-align:left }
+.item-selected, [data-picked="true"], .kingdom-inventory button:focus-visible {
+  outline:2px solid #fff4cf; outline-offset:-3px; box-shadow:inset 0 0 0 4px #bf922e,0 0 6px #ffda75;
+}

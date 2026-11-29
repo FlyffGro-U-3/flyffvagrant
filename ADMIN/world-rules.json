@@ -1,0 +1,65 @@
+{
+  "brandName": "Flyff Vagrant",
+  "version": "2.0.0",
+  "cityRadiusMeters": 500,
+  "detailStreamRadiusMeters": 180,
+  "wingRunSpeedMultiplier": 1.0,
+  "baseRunSpeed": 14.0,
+  "stripManmadeStructures": false,
+  "safeZoneCombatBlocked": true,
+  "safeZoneMonsterExclusion": true,
+  "maps": {
+    "flaris": {
+      "name": "Flaris",
+      "cityRadius": 90,
+      "sizeMeters": 3072,
+      "minLevel": 1,
+      "maxLevel": 27,
+      "warpZen": 0,
+      "weather": "leaves",
+      "ambientBed": "wind",
+      "musicTheme": "flaris",
+      "targetMonsterCount": 7000,
+      "spawn": { "x": 1336, "z": 1281 }
+    },
+    "robledal": {
+      "name": "Villa del Robledal",
+      "cityRadius": 500,
+      "sizeMeters": 3072,
+      "minLevel": 28,
+      "maxLevel": 48,
+      "warpZen": 2500,
+      "weather": "petals",
+      "ambientBed": "wind",
+      "musicTheme": "robledal",
+      "targetMonsterCount": 7000,
+      "spawn": { "x": 520, "z": 2440 }
+    },
+    "puerto": {
+      "name": "Puerto de Bruma",
+      "cityRadius": 250,
+      "sizeMeters": 3072,
+      "minLevel": 49,
+      "maxLevel": 76,
+      "warpZen": 6000,
+      "weather": "leaves",
+      "ambientBed": "water",
+      "musicTheme": "puerto",
+      "targetMonsterCount": 7000,
+      "spawn": { "x": 2300, "z": 2390 }
+    },
+    "ceniza": {
+      "name": "Cráter de Ceniza",
+      "cityRadius": 100,
+      "sizeMeters": 3072,
+      "minLevel": 77,
+      "maxLevel": 99,
+      "warpZen": 12000,
+      "weather": "embers",
+      "ambientBed": "tower",
+      "musicTheme": "ceniza",
+      "targetMonsterCount": 7000,
+      "spawn": { "x": 2540, "z": 490 }
+    }
+  }
+}
